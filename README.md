@@ -144,6 +144,36 @@ The official evaluation has a time limit of 30 minutes. If your inflation script
    <td>
    </td>
    <td>
+    0.103
+   </td>
+   <td>
+    darskkaa_dz
+   </td>
+   <td>
+    <a href="https://github.com/commaai/comma_video_compression_challenge/pull/157" target="_blank">
+     #157
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+    0.109
+   </td>
+   <td>
+    tcm_ctxmix
+   </td>
+   <td>
+    <a href="https://github.com/commaai/comma_video_compression_challenge/pull/156" target="_blank">
+     #156
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
     0.125
    </td>
    <td>
@@ -332,6 +362,21 @@ The official evaluation has a time limit of 30 minutes. If your inflation script
    <td>
     <a href="https://github.com/commaai/comma_video_compression_challenge/pull/133" target="_blank">
      #133
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+    0.168
+   </td>
+   <td>
+    judge_map_codec
+   </td>
+   <td>
+    <a href="https://github.com/commaai/comma_video_compression_challenge/pull/155" target="_blank">
+     #155
     </a>
    </td>
   </tr>
